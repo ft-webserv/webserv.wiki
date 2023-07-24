@@ -1,7 +1,7 @@
 # Webserv
 > created by hyeonjun, siyang, youngmch
 
-## 1. [Subject](https://cdn.intra.42.fr/pdf/pdf/86733/en.subject.pdf)
+## 1. [Subject](https://github.com/ft-webserv/webserv/wiki/Subject)
 ### External functs
 ### Mandatory part
 ### Bouns part
